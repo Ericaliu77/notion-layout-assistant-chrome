@@ -1,5 +1,9 @@
 # Notion Layout Assistant Design
 
+> Status: legacy / future reference for the current MVP. The active source of truth for ERI-14 and downstream work is `docs/superpowers/specs/2026-07-06-notion-formatting-mvp-spec.md`.
+>
+> This document describes an earlier Layout Assistant direction based on page-level style and layout enhancement. For the current MVP, do not treat layout presets, typography controls, injected styles, rollback state, or the in-page floating entry as implementation requirements. Reuse only the stack, privacy, testing, and extension-boundary principles unless a later product decision explicitly revives layout enhancement.
+
 ## Goal
 
 Build a privacy-conscious, non-AI-by-default Chrome extension for Notion layout assistance, while organizing the project around a spec-driven AI-assisted engineering workflow: brainstorm -> design spec -> implementation plan -> TDD implementation -> verification -> documentation.
