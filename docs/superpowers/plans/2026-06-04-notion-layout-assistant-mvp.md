@@ -1,5 +1,9 @@
 # Notion Layout Assistant MVP Implementation Plan
 
+> Status: superseded for the current MVP. Do not execute this plan for ERI-14 or downstream implementation work.
+>
+> The active source of truth is `docs/superpowers/specs/2026-07-06-notion-formatting-mvp-spec.md`. This older plan is retained only as historical reference for WXT/MV3 setup, storage boundaries, testing discipline, and privacy principles. Its layout presets, content overlay, injected styles, rollback model, and "side panel deferred" decision conflict with the current selection -> preview -> copy MVP and are non-MVP unless explicitly revived by a later issue.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build the first usable MVP of a privacy-conscious, non-AI-by-default Chrome extension for Notion layout assistance.
